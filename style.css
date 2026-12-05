@@ -26,10 +26,10 @@ html {scroll-behavior: smooth;}
 .choices li a:focus { border: 1px #6B705C solid; }
 /* ----------BANNER---------- */
 .hero {
-    aspect-ratio: 16/7;
+    height: 43.75%;
     width: 60%;
-    height: auto;
     margin-inline: auto;
+    padding: 1rem;
     background: linear-gradient(rgba(0, 0, 0, 0.3)), url("imgs/bg.jpg") center / cover #6B705C; 
     display: flex;
     flex-direction: column;
@@ -38,6 +38,13 @@ html {scroll-behavior: smooth;}
     flex-wrap: nowrap;
     margin-block: 1rem;
     gap: 1.5rem;
+}
+@supports (aspect-ratio: 16/7) {
+    .hero {
+        aspect-ratio: 16/7;
+        height: auto;
+        padding-top: 0;
+    }
 }
 .title {
     color: #FFF8E7;
@@ -49,7 +56,7 @@ html {scroll-behavior: smooth;}
         font-size: 3rem;
         -webkit-background-clip: text;
         background-clip: text;
-        background-image: repeating-linear-gradient(to right, #FFF8E7, #D7A86E,#FFF8E7);
+        background-image: repeating-linear-gradient(to right, #FFF8E7, #c7af6d,#ffffe7, #c7af6d);
         color: transparent;
     }
 }
