@@ -15,15 +15,24 @@ html {scroll-behavior: smooth;}
     border: 1px black solid;
     background-color: #FFF8E7;
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
+    justify-content: center;
     align-items: center;
 }
-.choices { display: flex; gap: 2.5rem; margin-right: 1rem;}
-.menu img { width: 5%; height: auto; }
+.choices { display: flex; gap: 1rem; margin-right: 1rem; flex-wrap: wrap; justify-content: center; }
+.menu img { width: 20%; height: auto; }
 .choices li { list-style-type: none; }
 .choices li a, .choices li a:visited { text-decoration: none; color: inherit; }
 .choices li a:hover { text-decoration: underline; color: #6B705C; }
 .choices li a:focus { border: 1px #6B705C solid; }
+@media screen and (min-width: 591px) {
+    .menu {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .choices { flex-wrap: nowrap; gap: 2.5rem; }
+    .menu img { width: 10%; }
+}
 /* ----------BANNER---------- */
 .hero {
     height: 43.75%;
@@ -120,7 +129,6 @@ html {scroll-behavior: smooth;}
     background-color: #3E2723;
     color: #FFF8E7;
     font-size: 15px;
-    cursor: pointer;
 }
 /* Hover */
 .coffee-button:hover {
@@ -134,11 +142,16 @@ html {scroll-behavior: smooth;}
     border-radius: 10px;
     padding: 2rem;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: 1fr;
     gap: 20px;
     place-items: center;
     background-color: #E8DCC8;
     margin: 1rem;
+}
+@media screen and (min-width: 400px) {
+    .coffee {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
 }
 /* ----------GIỚI THIỆU---------- */
 #gioi-thieu { 
