@@ -1,0 +1,307 @@
+*, *::before, *::after { 
+    box-sizing: border-box; 
+    padding: 0;
+}
+body { 
+    font-family: serif; 
+    color: #3E2723; 
+    min-height: 100vh; 
+    background-color: #F5EFE6; 
+    margin: 0;
+}
+html {scroll-behavior: smooth;}
+/* ----------MENU---------- */
+.menu {
+    border: 1px black solid;
+    background-color: #FFF8E7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.choices { display: flex; gap: 2.5rem; margin-right: 1rem;}
+.menu img { width: 5%; height: auto; }
+.choices li { list-style-type: none; }
+.choices li a, .choices li a:visited { text-decoration: none; color: inherit; }
+.choices li a:hover { text-decoration: underline; color: #6B705C; }
+.choices li a:focus { border: 1px #6B705C solid; }
+/* ----------BANNER---------- */
+.hero {
+    aspect-ratio: 16/7;
+    width: 60%;
+    height: auto;
+    margin-inline: auto;
+    background: linear-gradient(rgba(0, 0, 0, 0.3)), url("imgs/bg.jpg") center / cover #6B705C; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    margin-block: 1rem;
+    gap: 1.5rem;
+}
+.title {
+    color: #FFF8E7;
+    font-size: 2rem;
+    font-weight: bold;
+}
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+    .title--noi-bat {
+        font-size: 3rem;
+        -webkit-background-clip: text;
+        background-clip: text;
+        background-image: repeating-linear-gradient(to right, #FFF8E7, #D7A86E,#FFF8E7);
+        color: transparent;
+    }
+}
+.order {
+    display: block;
+    font-size: 1rem;
+    border: 1px black solid;
+    border-radius: 8px;
+    padding: 0.5em;
+    background-color: #3E2723;
+}
+.hero a:link, .hero a:visited { text-decoration: none; }
+.hero a:hover { text-decoration: underline; background-color: #FFF8E7; color: #3E2723; }
+/* ----------MỘT THẺ CÀ PHÊ---------- */
+.coffee-card {
+    width: 300px;
+    background-color: #F5E6CC;
+    border: 1px solid #6D4C41;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+}
+/* Ảnh */
+.coffee-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+/* Tên cà phê */
+.coffee-title {
+    margin: 15px 0 10px;
+    color: #3E2723;
+    font-size: 28px;
+    font-family: Georgia, serif;
+}
+/* Các tiêu chí */
+.coffee-features {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    color: #6D4C41;
+    font-size: 14px;
+}
+/* Mô tả */
+.coffee-description {
+    padding: 0 25px;
+    color: #3E2723;
+    line-height: 1.5;
+}
+/* Nút */
+.coffee-button {
+    margin: 10px 0 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    background-color: #3E2723;
+    color: #FFF8E7;
+    font-size: 15px;
+    cursor: pointer;
+}
+/* Hover */
+.coffee-button:hover {
+    background-color: #6D4C41;
+}
+/* ----------BỐ CỤC CHO MENU CHỌN COFFEE---------- */
+#drinks {background-color: #6D4C41; border: 1px black solid; margin-block: 1.5rem;}
+.dich-vu { margin-block: 1.5rem; font-size: 2rem; text-align: center; color: #FFF8E7; }
+.coffee {
+    border: 1px #3E2723 solid;
+    border-radius: 10px;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    place-items: center;
+    background-color: #E8DCC8;
+    margin: 1rem;
+}
+/* ----------GIỚI THIỆU---------- */
+#gioi-thieu { 
+    background-color: #F5E6CC; 
+    border: 1px black solid; 
+    margin-block: 1.5rem;
+    padding: 1rem;
+}
+.content { 
+    border: 1px black solid; 
+    border-radius: 10px; 
+    padding: 2rem; 
+    background-color: #3E2723; 
+    color: #FFF8E7;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+.anh-gioi-thieu img { 
+    display: block; 
+    border-radius: 12px;
+}
+/* ----------COMBO---------- */
+.coffee-plan {
+    background-color: #F5E6CC;
+    color: #6D4C41;
+    padding: 25px;
+    border: 1px solid #D7CCC8;
+    border-radius: 18px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+/* Tiêu đề */
+.coffee-plan h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #3E2723;
+    font-size: 24px;
+}
+/* Danh sách */
+.coffee-plan ul {
+    padding: 0;
+    margin: 0 0 25px;
+    list-style: none;
+}
+.coffee-plan li {
+    padding: 8px 0;
+    border-bottom: 1px solid #D7CCC8;
+}
+/* Nút */
+.coffee-plan button {
+    margin-top: auto;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    background-color: #3E2723;
+    color: #FFF8E7;
+}
+/* Hover card */
+.coffee-plan:hover {
+    box-shadow: 0 10px 25px rgba(62, 39, 35, 0.18);
+}
+/* Hover button */
+.coffee-plan button:hover {
+    background-color: #6D4C41;
+}
+#combo {
+    background-color: #6D4C41; 
+    border: 1px black solid; 
+    margin-block: 1.5rem;
+    padding: 1rem;
+}
+#combo h2 { color: #FFF8E7; margin-block: 1.5rem; text-align: center; }
+.uu-dai {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+/* nổi bật */
+.coffee-plan--noi-bat {
+    border: 5px #B7793E solid;
+    background-color: #FFF3DC;
+}
+.coffee-plan--noi-bat h3 { color: #3E2723; }
+.coffee-plan--noi-bat button {
+    background-color: #B7793E;
+    color: #FFF8E7;
+}
+/* ----------CONTACT---------- */
+#contact h2 {
+    margin-top: 3rem;
+    text-align: center;
+}
+.lien-he {
+    max-width: 650px;
+    margin: 1.5rem auto;
+    padding: 30px;
+    background-color: #F5E6CC;
+    border: 1px solid #D7CCC8;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(62, 39, 35, 0.12);
+}
+/* Mỗi nhóm label + input */
+.lien-he > div {
+    margin-bottom: 20px;
+}
+/* Label */
+.lien-he label {
+    display: block;
+    margin-bottom: 8px;   
+    color: #3E2723;
+    font-weight: bold;
+    font-size: 16px;
+}
+/* Input, select, textarea */
+.lien-he input, .lien-he select, .lien-he textarea {
+    width: 100%; 
+    padding: 12px 15px;
+    border: 1px solid #C8B6A6;
+    border-radius: 10px;
+    background-color: #FFF8E7;
+    color: #3E2723;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+}
+/* Khi người dùng click vào ô */
+.lien-he input:focus, .lien-he select:focus, .lien-he textarea:focus {
+    border-color: #B7793E;
+    box-shadow: 0 0 0 3px rgba(183, 121, 62, 0.15);
+}
+/* Placeholder */
+.lien-he input::placeholder, .lien-he textarea::placeholder {color: #9A8575;}
+/* Textarea */
+.lien-he textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+.lien-he button {
+    background-color: #8B5E3C;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    display: block;
+    margin-inline: auto;
+}
+.lien-he button:hover {
+    background-color: #6F472D;
+    text-decoration: underline;
+}
+/* ----------CHÂN TRANG---------- */
+#address {
+    background-color: #8B5E3C;
+    border: 1px black solid;
+}
+.list-contact {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.list-contact li {
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 1em;
+    color: #FFF8E7;
+    list-style: none;
+}
