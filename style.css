@@ -412,3 +412,14 @@ html {
   color: #fff8e7;
   list-style: none;
 }
+/* ----------NÚT BACK TO TOP---------- */
+.back-to-top img {
+    position: fixed;
+    right: 2rem;
+    bottom: 2rem;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    padding: 0.5rem;
+    background-color: #fff8e7;
+}
