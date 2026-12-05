@@ -1,4 +1,4 @@
-# Quán cà phê Gió (Dự án 1)
+# Quán cà phê nhỏ (Dự án 1)
 
 Landing page responsive cho một quán cà phê, làm trong khóa web của em.
 
