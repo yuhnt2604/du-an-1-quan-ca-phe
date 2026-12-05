@@ -13,4 +13,4 @@ Landing page responsive cho một quán cà phê, làm trong khóa web của em.
 - Git, GitHub Pages
 
 ## Ảnh
-Ảnh từ trên Web và được tạo bởi AI (ghi tên tác giả nếu muốn).
+Ảnh từ trên Web và được tạo bởi AI.
