@@ -226,7 +226,7 @@ html {scroll-behavior: smooth;}
 #combo h2 { color: #FFF8E7; margin-block: 1.5rem; text-align: center; }
 .uu-dai {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr;
     gap: 1rem;
 }
 /* nổi bật */
@@ -238,6 +238,11 @@ html {scroll-behavior: smooth;}
 .coffee-plan--noi-bat button {
     background-color: #B7793E;
     color: #FFF8E7;
+}
+@media screen and (min-width: 578px) {
+    .uu-dai {
+        grid-template-columns: repeat(3,1fr);
+    }
 }
 /* ----------CONTACT---------- */
 #contact h2 {
