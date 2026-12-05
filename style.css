@@ -72,12 +72,16 @@ html {scroll-behavior: smooth;}
 .hero a:hover { text-decoration: underline; background-color: #FFF8E7; color: #3E2723; }
 /* ----------MỘT THẺ CÀ PHÊ---------- */
 .coffee-card {
-    width: 300px;
     background-color: #F5E6CC;
     border: 1px solid #6D4C41;
     border-radius: 20px;
     overflow: hidden;
     text-align: center;
+}
+@media screen and (min-width: 443px) {
+    .coffee-card {
+        width: 300px;
+    }
 }
 /* Ảnh */
 .coffee-image {
